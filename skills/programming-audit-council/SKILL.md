@@ -23,6 +23,9 @@ The CSV column template is the canonical internal structure for all programs:
 
 Populate `EXERCISE` and `VIDEO_LINK` using `exercise-library-video` — canonical name required, link only when it verifiably shows that exact movement, otherwise leave `VIDEO_LINK` blank.
 
+### Speed line (REQUIRED for field-sport athletes)
+The first row of the week is the `SPEED` or `SPEED BLOCKED` line defined in `sprint-speed-development`. A week without it is not issued.
+
 ### Output format options
 Emit in the user's chosen format (recorded in `coach-builder-router`):
 - **CSV** — native, the template as-is. File naming with explicit focus, example: `W1_D3_LowerPower_Posterior.csv`.
@@ -50,7 +53,7 @@ Typical errors to avoid: eccentric pause on fast concentric lifts (RDL, trap bar
 Checks: heavy pattern redundancies within the same 48h window, anterior/posterior ratio, recovery consistency, clear daily focus, logical intra-mesocycle progression.
 
 ### JUDGE_2 — Sport-Specific
-Checks: at least one power/explosive intent day, presence of a specific field day (mechanics, acceleration, COD, deceleration), upper body with a transfer element, absence of "gym-only" weeks with no field transfer.
+Checks: at least one power/explosive intent day, the speed line (acceleration and top speed both present, or the blocking reason with a named test day and a dosed substitute), presence of a specific field day (mechanics, acceleration, COD, deceleration), upper body with a transfer element, absence of "gym-only" weeks with no field transfer.
 
 ### JUDGE_3 — Clinical/Prehab
 Checks: explicit Sanford gate before main lifts and field day, prehab present but not redundant, presence of a genuine recovery day (CARs, breathing, mobility, downregulation), absence of duplicate Copenhagen/tibialis/soleus work in the same microcycle.
@@ -111,6 +114,7 @@ RPE caps:
 - Shin pain after tibialis → maintain volume, do not progress.
 - DOMS >48h after Nordic → same volume, do not progress.
 - Sprint RPE >target+1 for ≥2 sessions → reduce target RPE by 0.5.
+- Same running gate missed 2 weeks in a row → its missing test is the first item of the week, on a named day.
 - Unstable landing on jumps → do not increase volume.
 - Groin pain after Copenhagen → mandatory 48h gap before the next adductor stimulus.
 
@@ -133,4 +137,4 @@ When a decision matches a `council-escalation` gate (return-to-run after injury,
 
 ## Scope
 
-This skill governs programming. For the underlying biomechanical logic use `elite-sc-system`. For football/RB specifics use `football-rb-system`. For advanced VBT use `vbt-rfd-open-sets`. For clinical/return-to-run use `clinical-prehab-system`. For HYROX/hybrid use `hyrox-hybrid-system`.
+This skill governs programming. For the underlying biomechanical logic use `elite-sc-system`. For football/RB specifics use `football-rb-system`. For sprint doses use `sprint-speed-development`. For advanced VBT use `vbt-rfd-open-sets`. For clinical/return-to-run use `clinical-prehab-system`. For HYROX/hybrid use `hyrox-hybrid-system`.

@@ -2,12 +2,12 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Validate skills](https://github.com/davidesilver/sc-coach-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/davidesilver/sc-coach-skills/actions/workflows/validate.yml)
-![Skills: 20](https://img.shields.io/badge/skills-20-blue.svg)
+![Skills: 21](https://img.shields.io/badge/skills-21-blue.svg)
 ![Format: Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-orange.svg)
 
 **A Strength & Conditioning coach for Claude that refuses to program without data and stops when something hurts.**
 
-sc-coach-skills is an open-source pack of 20 Claude Agent Skills. Together they cover the full coaching cycle: intake, clinical screening, periodization, weekly programming governance, and sport-specific programming for powerlifting, Olympic weightlifting, American football (running back), hybrid/HYROX athletes, and general population fitness.
+sc-coach-skills is an open-source pack of 21 Claude Agent Skills. Together they cover the full coaching cycle: intake, clinical screening, periodization, weekly programming governance, and sport-specific programming for powerlifting, Olympic weightlifting, American football (running back), hybrid/HYROX athletes, and general population fitness.
 
 No real athlete data lives in this repository. Every skill is a generic, reusable methodology, and every number in it is tagged with how well it was checked (see [Where this comes from](#where-this-comes-from-and-why-you-should-trust-it)).
 
@@ -117,6 +117,7 @@ Skills live in `skills/<name>/SKILL.md`, a flat layout compatible with [skills.s
 | 17 | `female-athlete-programming` | Physiological domain | Female athletes (menstrual-cycle modulation, RED-S screening) |
 | 18 | `council-escalation` | Decision escalation | High-stakes decisions (return-to-run, peak-vs-extend, goal conflicts, first macrocycle) |
 | 19 | `literature-lookup` | Evidence retrieval | Everyone (on-demand literature for claims verification) |
+| 20 | `sprint-speed-development` | Physical-quality domain | Football / RB and other field athletes (sprint doses, weekly placement, return to sprinting) |
 
 ## Recommended stacks by profile
 
@@ -124,7 +125,7 @@ Skills in each stack are listed in the order they come into play.
 
 - Powerlifter: `coach-builder-router`, `elite-sc-system`, `athlete-profiling-benchmarking`, `biomechanics-movement-screen`, `periodization-block-planner`, `programming-audit-council`, `powerlifting-peaking-system`, `vbt-rfd-open-sets`, `tendon-power-architecture`
 - Olympic weightlifter: `coach-builder-router`, `elite-sc-system`, `athlete-profiling-benchmarking`, `periodization-block-planner`, `programming-audit-council`, `olympic-weightlifting-technique`, `vbt-rfd-open-sets`, `tendon-power-architecture`
-- Football/RB: `coach-builder-router`, `elite-sc-system`, `athlete-profiling-benchmarking`, `biomechanics-movement-screen`, `periodization-block-planner`, `programming-audit-council`, `football-rb-system`, `football-cod-footwork`, `tendon-power-architecture`, `clinical-prehab-system`, `vbt-rfd-open-sets`
+- Football/RB: `coach-builder-router`, `elite-sc-system`, `athlete-profiling-benchmarking`, `biomechanics-movement-screen`, `periodization-block-planner`, `programming-audit-council`, `football-rb-system`, `sprint-speed-development`, `football-cod-footwork`, `tendon-power-architecture`, `clinical-prehab-system`, `vbt-rfd-open-sets`
 - Hybrid/HYROX athlete: `coach-builder-router`, `elite-sc-system`, `athlete-profiling-benchmarking`, `periodization-block-planner`, `programming-audit-council`, `hyrox-hybrid-system`, `energy-systems-recovery`, `vbt-rfd-open-sets`
 - General population: `coach-builder-router`, `elite-sc-system` (simplified), `biomechanics-movement-screen`, `general-population-fitness`
 
