@@ -43,6 +43,17 @@ Block periodization divides the macrocycle into three sequential phases with dis
 | Intensification | 75-90% | 3-6 | 3-4 | 90-180s | 2-4 wks |
 | Realization | 85-95%+ | 1-3 | 2-3 | 2-5min | ~2 wks |
 
+## Speed by phase (field-sport athletes)
+
+[C, internal rule] Every phase carries speed. Each week plan opens with the speed line from `sprint-speed-development`: a dosed entry, or the blocking reason with a test day and a substitute.
+
+| Phase | Acceleration | Top speed |
+|---|---|---|
+| Accumulation | 1 day, low end of the metres | build-ups, then flies |
+| Intensification | 1 day, metres rise | 1 day of flies |
+| Realization | 1 day, metres cut by about half, full intensity | 1 short exposure |
+| In-season | from practice, plus a few starts | 1 short exposure away from the game |
+
 ## When to choose Block vs. Linear vs. DUP vs. Conjugate
 - **Block**: intermediate/advanced athletes with a single clear peak (competition, test, season); maximum phase specificity.
 - **Linear**: beginners, where every variable can progress predictably without needing undulation.

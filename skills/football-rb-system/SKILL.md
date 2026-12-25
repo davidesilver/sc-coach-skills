@@ -65,6 +65,23 @@ In contact, one arm acts as a lock (High and Tight) while the other acts as a we
 
 Every productive week for an RB must include: a power day, field speed/acceleration, exposure to COD or deceleration drills, upper body work with transfer, and tissue resilience work. Transfer hierarchy: field technique → explosive expression → transferable strength → structural prehab.
 
+Open the week with the speed line from `sprint-speed-development` (a dosed sprint entry, or the blocking reason with a test day and a substitute). Sprint doses, weekly layouts and the return-to-sprint ladder live there.
+
+## RB Field Session Doses
+
+[OPINION] Ball in hand from the first rep, new stance or side each set. Pick one line per quality; 12-20 hard reps in total, then stop.
+
+| Quality | Drill | Dose | Rest |
+|---|---|---|---|
+| First step | Start from the RB stance (2-point, hands on knees) on a visual cue | 5 x 10 m, 95-100% | 2 min |
+| Press and cut | Press the hole at a cone, jump cut to the next gap, burst | 3 per side x 5 + 5 m, 85-95% | 90 s |
+| Open-field cut | Speed cut around 45°, accelerate out | 3 per side x 10 + 10 m, 85-95% | 2 min |
+| One on one | Pressure step on a coach or partner who gives a late cue | 6 reps, 10 m | 90 s |
+| Contact balance | Run through a pad bump, regain posture, burst | 3 per side x 10 m, 80-90% | 90 s |
+| Ball security | Carry with a partner who tries to strip the ball | 4 x 15 m, 70% | 60 s |
+
+Pads and reactive drills open only after the planned version is clean at the same speed.
+
 ## Mandatory Structural Work
 
 - Maximal isometrics for tendon stiffness (see `elite-sc-system`).
@@ -90,4 +107,4 @@ Contact balance, ball security, push-pull mechanics and priorities are coaching 
 
 ## Scope
 
-Skill dedicated to football players and RBs. For weekly governance use `programming-audit-council`. For specific VBT parameters use `vbt-rfd-open-sets`. For detailed COD/footwork use `football-cod-footwork`. For pain, return-to-run, and MTSS use `clinical-prehab-system`. For in-depth tendon architecture use `tendon-power-architecture`.
+Skill dedicated to football players and RBs. For weekly governance use `programming-audit-council`. For specific VBT parameters use `vbt-rfd-open-sets`. For sprint doses and return to sprinting use `sprint-speed-development`. For detailed COD/footwork use `football-cod-footwork`. For pain, return-to-run, and MTSS use `clinical-prehab-system`. For in-depth tendon architecture use `tendon-power-architecture`.

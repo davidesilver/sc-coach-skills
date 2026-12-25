@@ -26,8 +26,8 @@ Stack: `elite-sc-system` → `athlete-profiling-benchmarking` → `programming-a
 Focus: snatch/clean & jerk technique, early arm bend correction, jerk footwork.
 
 ### Profile 3 — American football / Running back
-Stack: `elite-sc-system` → `athlete-profiling-benchmarking` → `programming-audit-council` → `football-rb-system` → `football-cod-footwork` → `tendon-power-architecture` → `clinical-prehab-system` → `vbt-rfd-open-sets`.
-Focus: 200ms window, contact balance, ball security, COD, prehab.
+Stack: `elite-sc-system` → `athlete-profiling-benchmarking` → `programming-audit-council` → `football-rb-system` → `sprint-speed-development` → `football-cod-footwork` → `tendon-power-architecture` → `clinical-prehab-system` → `vbt-rfd-open-sets`.
+Focus: acceleration and top speed, 200ms window, contact balance, ball security, COD, prehab.
 
 ### Profile 4 — Hybrid athlete / HYROX
 Stack: `elite-sc-system` → `athlete-profiling-benchmarking` → `programming-audit-council` → `hyrox-hybrid-system` → `energy-systems-recovery` → `vbt-rfd-open-sets`.

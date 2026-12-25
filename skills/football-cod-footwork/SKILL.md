@@ -61,11 +61,16 @@ Keeping the hips squared to the line of scrimmage for as long as possible makes 
 ## Progression Order (COD)
 
 [OPINION]
-1. Slow-speed directional markers (cone walks)
-2. Deceleration + cut (no sprint out)
-3. COD with sprint out to 5 m
-4. Reactive COD (light cue, mirror drill)
-5. Ball in hand / sport-specific application
+
+| Step | Work | Dose | Intensity | Rest |
+|---|---|---|---|---|
+| 1 | Slow-speed directional markers (cone walks) | 3 per side x 10 m | walk to jog | 30 s |
+| 2 | Deceleration + cut, no sprint out | 4 x 10 m to a 3-step stop, then 3 cuts per side | 60-75% | 90 s |
+| 3 | COD with sprint out to 5 m | 4 per side x 5 + 5 m | 80-90% | 90 s |
+| 4 | Reactive COD (light cue, mirror drill) | 6-8 reps of 4-6 s | 90-100% | 2 min |
+| 5 | Ball in hand / sport-specific application | 8-12 reps, see `football-rb-system` | 90-100% | 2 min |
+
+Move up after two clean sessions at a step. Pain, or a stop that takes extra steps, means one step back. Count hard cuts (steps 3-5): start at 8-12 per session and 24 per week, two sessions at least 48 hours apart.
 
 ## Common RB-Specific Faults
 
@@ -79,9 +84,11 @@ Keeping the hips squared to the line of scrimmage for as long as possible makes 
 
 ## Reference Drills
 
-- **Line Response Drill**: quick feet on a fixed line, for neural reaction frequency.
-- **Sweep Drill**: weaving between cones while receiving the ball, always transferring it to the side opposite the simulated defender — automates ball security during lateral movement.
-- **Cone Hops**: single-leg lateral hops over two cones followed by a 5-yard burst, for the explosive transition from lateral power to linear acceleration.
+- **Line Response Drill**: quick feet on a fixed line, for neural reaction frequency. 4 x 6 s, 60 s rest.
+- **Sweep Drill**: weaving between cones while receiving the ball, always transferring it to the side opposite the simulated defender — automates ball security during lateral movement. 4 x 15 m at 70-80%, 60 s rest.
+- **Cone Hops**: single-leg lateral hops over two cones followed by a 5-yard burst, for the explosive transition from lateral power to linear acceleration. 3 x 2 per side, 90 s rest.
+
+Drill doses are [OPINION].
 
 ## References
 
@@ -91,4 +98,4 @@ Change-of-direction biomechanics also draws on: braking-step principles from ath
 
 ## Scope
 
-Skill dedicated to COD and footwork for football/RB. For the general overview of the role use `football-rb-system`. For programming governance use `programming-audit-council`. For tendon architecture (stiffness, RFD) use `tendon-power-architecture`.
+Skill dedicated to COD and footwork for football/RB. For the general overview of the role use `football-rb-system`. For linear sprints use `sprint-speed-development`. For programming governance use `programming-audit-council`. For tendon architecture (stiffness, RFD) use `tendon-power-architecture`.
