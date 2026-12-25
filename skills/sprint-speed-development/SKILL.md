@@ -51,7 +51,8 @@ Why keep top speed in: in 37 Gaelic footballers, reaching over 95% of maximal ve
 
 | Last three weeks | First week |
 |---|---|
-| Sprints at 90% or more | Dose table, low end |
+| Sprints at 90% or more, some of them beyond 20 m | Dose table, low end |
+| Sprints at 90% or more, all of 20 m or less | Acceleration from the dose table, low end; the top-speed day is build-ups to 30-40 m for one or two weeks, then flies |
 | No sprints, no regular running | Steps 3 and 4 of the ladder below, one session each |
 | Regular practice running, nothing above 80% | One speed day only: 3 build-ups, then 2-3 flies at 90-95%. Second speed day from the next week |
 

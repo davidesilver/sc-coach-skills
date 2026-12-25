@@ -53,7 +53,12 @@ Typical errors to avoid: eccentric pause on fast concentric lifts (RDL, trap bar
 Checks: heavy pattern redundancies within the same 48h window, anterior/posterior ratio, recovery consistency, clear daily focus, logical intra-mesocycle progression.
 
 ### JUDGE_2 — Sport-Specific
-Checks: at least one power/explosive intent day, the speed line (acceleration and top speed both present, or the blocking reason with a named test day and a dosed substitute), presence of a specific field day (mechanics, acceleration, COD, deceleration), upper body with a transfer element, absence of "gym-only" weeks with no field transfer.
+Checks: at least one power/explosive intent day, the speed line, presence of a specific field day (mechanics, acceleration, COD, deceleration), upper body with a transfer element, absence of "gym-only" weeks with no field transfer.
+
+The speed line passes in one of three forms:
+1. Acceleration and top speed both present.
+2. The dosed entry row or ladder step that `sprint-speed-development` prescribes for this athlete, named in the plan. Never ask for work above the open ladder step.
+3. The blocking reason, with a named test day and a dosed substitute.
 
 ### JUDGE_3 — Clinical/Prehab
 Checks: explicit Sanford gate before main lifts and field day, prehab present but not redundant, presence of a genuine recovery day (CARs, breathing, mobility, downregulation), absence of duplicate Copenhagen/tibialis/soleus work in the same microcycle.
